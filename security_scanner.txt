@@ -1,0 +1,47 @@
+AI security scanner for Python:
+- Reads python files and uses AI to scan them for security flaws
+- Color codes the severity of the issue, so it can be prioritized
+- What is Gemini API?
+Gemini API is a service that allows developers to integrate Google’s advanced AI models 
+into their own applications. It enables software to perform tasks like generating text, 
+analyzing images, writing code, and understanding complex data, making it easy to build 
+intelligent, AI-powered features without training your own models.
+
+Detail into API:
+An API service lets your program borrow a pre-made feature from another company instead of building it from scratch.
+Suppose a developer is building a travel app and wants to add a feature that shows the local weather to users.
+Instead of building satellites and tracking the weather themselves, they use an API service. Here is exactly how they would use it in their code:
+They sign up on a weather website to get a secure API key.
+They save this key inside their private .env file.
+They install the weather company's code
+
+You are 100% correct that an API lets you use pre-made features for your projects. However, it is not limited to generative AI.
+AI is just one option: APIs are used for almost everything in software, from showing Google Maps to processing credit card payments.
+Any software can have an API: Any program that wants to share its data or features with another program can create an API.
+To make your definition 100% correct for all of tech, you can tweak it to: "An API is a service that lets different software programs talk to each other so developers can use pre-made features in their own projects."
+
+What is a .env file?
+A secret notepad for your program. Stores sensitive data such as configuration keys and passwords
+like Gemini API key (It's dangerous to share this code to someone, you have to keep it hidden when
+publishing your project into platforms like GitHub)
+
+What is a .gitignore file?
+- The .gitignore is a list of instructions for Git
+- It tells which files and folders should be ignored while saving or sharing the project publicly 
+- It's like saying: "Do not photograph my trash can or my private safe (key)".
+- To hid the sensitive info file, we put commands like .env and venv/ in the .gitignore file so they
+don't get uploaded to GitHub.
+
+What is a virtual environment?
+- Isolated workspace for a specific project
+- Can install python packages specific to that project without disturbing any other python projects on your computer
+Example:
+Imagine you have two Python projects:
+- Project A needs version 1.0 of a particular library.
+- Project B needs version 2.0 of the same library.
+Installing both versions globally can cause conflicts. A virtual environment keeps each project's packages separate.
+Imagine your computer is a house.
+- Global installation = You put a tool in the main garage, where everyone in the house can access it.
+- Virtual environment = You give each project its own toolbox, containing only the tools that project needs.
+In Python, a package is a collection of prewritten code that you can use in your programs.
+For example, if y
